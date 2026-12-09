@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://towndistill.github.io"><img src="https://img.shields.io/badge/个人官网-towndistill.github.io-0B1D3A?style=flat-square&labelColor=C9A45C" alt="TownDistill Website" /></a>&nbsp;
   <a href="https://www.fbmquant.cn"><img src="https://img.shields.io/badge/FBMQuant_官网-fbmquant.cn-0B1D3A?style=flat-square&labelColor=C9A45C" alt="FBMQuant" /></a>&nbsp;
   <a href="https://www.fbmquant.cn/data-access"><img src="https://img.shields.io/badge/Agent_%26_MCP-接入文档-0B1D3A?style=flat-square&labelColor=C9A45C" alt="Agent & MCP Docs" /></a>&nbsp;
   <a href="https://github.com/Towndistill/fbmquant-cli"><img src="https://img.shields.io/badge/Open_Source-fbmquant--cli-0B1D3A?style=flat-square&labelColor=C9A45C" alt="fbmquant-cli" /></a>
@@ -41,7 +42,7 @@ fbmquant summary --city xiamen --json
 
 | 品牌 / 板块 | 定位 | 公开入口 |
 |---|---|---|
-| **小镇蒸馏家 · TownDistill** | AI 实践、开源工具与可复用工作流方法论 | [github.com/Towndistill](https://github.com/Towndistill) |
+| **小镇蒸馏家 · TownDistill** | AI 实践、开源工具、10 篇方法教程与可复现练习包 | [towndistill.github.io](https://towndistill.github.io) · [GitHub](https://github.com/Towndistill) |
 | **FBMQuant（FBM楼市量化）** | 房地产市场数据研究、单盘量化档案与 Agent 数据接口 | [fbmquant.cn](https://www.fbmquant.cn) · [`fbmquant-cli`](https://github.com/Towndistill/fbmquant-cli) |
 | **巨人的答案** | 商业与人物深度研究视频系列 | 持续筹备与更新中 |
 
