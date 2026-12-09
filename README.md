@@ -6,19 +6,14 @@
 
 <p align="center">
   <strong>Ideas distilled. Tools built.</strong><br/>
-  把做成的事，变成有用的作品。关于 AI、内容与数据，把实践留下来，让方法可以被复用。
+  不断探索 · 不断学习 · 不断创新 · 不断优化 · 不断迭代<br/>
+  <sub>Keep Exploring · Keep Learning · Keep Innovating · Keep Optimizing · Keep Iterating</sub>
 </p>
 
 <p align="center">
-  <a href="https://www.fbmquant.cn">
-    <img src="https://img.shields.io/badge/FBMQuant_官网-fbmquant.cn-0B1D3A?style=flat-square&labelColor=C9A45C" alt="FBMQuant" />
-  </a>
-  <a href="https://www.fbmquant.cn/data-access">
-    <img src="https://img.shields.io/badge/Agent_%26_MCP-接入文档-0B1D3A?style=flat-square&labelColor=C9A45C" alt="Agent & MCP Docs" />
-  </a>
-  <a href="https://github.com/Towndistill/fbmquant-cli">
-    <img src="https://img.shields.io/badge/Open_Source-fbmquant--cli-0B1D3A?style=flat-square&labelColor=C9A45C" alt="fbmquant-cli" />
-  </a>
+  <a href="https://www.fbmquant.cn"><img src="https://img.shields.io/badge/FBMQuant_官网-fbmquant.cn-0B1D3A?style=flat-square&labelColor=C9A45C" alt="FBMQuant" /></a>&nbsp;
+  <a href="https://www.fbmquant.cn/data-access"><img src="https://img.shields.io/badge/Agent_%26_MCP-接入文档-0B1D3A?style=flat-square&labelColor=C9A45C" alt="Agent & MCP Docs" /></a>&nbsp;
+  <a href="https://github.com/Towndistill/fbmquant-cli"><img src="https://img.shields.io/badge/Open_Source-fbmquant--cli-0B1D3A?style=flat-square&labelColor=C9A45C" alt="fbmquant-cli" /></a>
 </p>
 
 ---
